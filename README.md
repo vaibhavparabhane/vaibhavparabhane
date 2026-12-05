@@ -2,7 +2,7 @@
 
 **Data Engineer | Data Analyst | PGCP-BDA @ C-DAC VITA | Immediate Joiner**
 
-I build data pipelines and turn raw data into insights and dashboards. I hold a B.Tech in Artificial Intelligence & Data Science (AISSMS IOIT, Pune, 2026) and am completing the Post Graduate Certificate Programme in Big Data Analytics at C-DAC VITA, Pune. I'm looking for full-time roles in Data Engineering, Data Analytics and Applied AI.
+I build data pipelines and turn raw data into insights and dashboards. I hold a B.Tech in Artificial Intelligence & Data Science from AISSMS Institute of Information Technology, Savitribai Phule Pune University (2026), and I'm completing the Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA) at C-DAC VITA, Mumbai. I'm looking for full-time roles in Data Engineering, Data Analytics and Applied AI.
 
 ## 🛠️ Tech Stack
 
