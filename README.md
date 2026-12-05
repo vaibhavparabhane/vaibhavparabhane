@@ -2,7 +2,7 @@
 
 **Data Engineer | Data Analyst | PGCP-BDA @ C-DAC VITA | Immediate Joiner**
 
-I build data pipelines and turn raw data into insights and dashboards. I hold a B.Tech in Artificial Intelligence & Data Science from AISSMS Institute of Information Technology, Savitribai Phule Pune University (2026), and I'm completing the Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA) at C-DAC VITA, Mumbai. I'm looking for full-time roles in Data Engineering, Data Analytics and Applied AI.
+I build data pipelines and turn raw data into insights and dashboards. I hold a B.Tech in Artificial Intelligence & Data Science from AISSMS Institute of Information Technology, Savitribai Phule Pune University (2026), and I'm currently pursuing the Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA) at C-DAC VITA, Mumbai. I'm looking for full-time roles in Data Engineering, Data Analytics and Applied AI.
 
 ## 🛠️ Tech Stack
 
@@ -43,7 +43,3 @@ I build data pipelines and turn raw data into insights and dashboards. I hold a 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/vaibhav-parabhane)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaibhavsparabhane@gmail.com)
-
-## 📊 GitHub Stats
-
-![Vaibhav's GitHub stats](https://github-readme-stats.vercel.app/api?username=vaibhavparabhane&show_icons=true&theme=default)
